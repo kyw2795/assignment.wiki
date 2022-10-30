@@ -16,6 +16,6 @@
 ![16](https://user-images.githubusercontent.com/112858929/198886608-2f505ea7-0781-4032-a248-4e16e1aed8c0.png)
 ![17 1](https://user-images.githubusercontent.com/112858929/198886610-2fa00a6c-fa68-4cf2-a827-c39087647809.png)
 ![18 1](https://user-images.githubusercontent.com/112858929/198886613-66bfdaf7-334f-4b77-8a8e-fd10885fcb98.png)
-![19](https://user-images.githubusercontent.com/112858929/198886615-3d9f8e4a-5db6-4849-a610-5f121ef16c35.png)
-![24 1](https://user-images.githubusercontent.com/112858929/198886629-6b234267-1791-4d88-95f9-c3a111634d11.png)
+![19 1](https://user-images.githubusercontent.com/112858929/198886685-a57d962b-24a3-407f-b2e9-a9ad8518eccb.png)
+![24 2](https://user-images.githubusercontent.com/112858929/198886704-82ce4ab9-e2ea-43fd-9167-f16fdf77db7e.png)
 
